@@ -1,4 +1,4 @@
-package com.bank.model;
+Xpackage com.bank.model;
 
 import java.math.BigDecimal;
 import java.time.LocalDate;
